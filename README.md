@@ -1,6 +1,6 @@
 # CBS MarketingLab website
 
-Live: https://eric99et.github.io/cbs-marketinglab/
+Live: https://cbsmarketinglab.com
 
 Built with [Astro](https://astro.build) and [GSAP](https://gsap.com). Deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
@@ -19,6 +19,6 @@ npm run dev
 - `src/styles/global.css` - brand tokens (colours and fonts are provisional until the board confirms)
 - `public/img/` - images (currently cropped from Instagram; replace with full-resolution originals)
 
-## Custom domain later
+## Domain
 
-When `cbsmarketinglab.dk` is bought: set `site` to the domain and `base` to `/` in `astro.config.mjs`, add `public/CNAME` with the domain, and set the domain under Settings > Pages.
+`cbsmarketinglab.com` is bought through Cloudflare and served by GitHub Pages from the `CBSMarketingLab/MLAB-Website` repo. `public/CNAME` holds the domain and `astro.config.mjs` has `site` set to it. DNS records live in Cloudflare (A records for `@` to GitHub Pages, CNAME `www` to `cbsmarketinglab.github.io`, DNS only).
