@@ -13,7 +13,7 @@ const {
   schema = [],
 } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-// Canonical follows the live site (astro.config `site` + `base`). Switch both when cbsmarketinglab.dk goes live.
+// Canonical follows the live site (astro.config `site` + `base`). Live domain: cbsmarketinglab.com.
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const home = new URL(`${base}/`, Astro.site).href;
 const ogImage = new URL(`${base}/og.jpg`, Astro.site).href;

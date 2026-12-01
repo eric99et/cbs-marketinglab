@@ -5,8 +5,8 @@ export const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const img = (n: string) => `${base}/img/${n}.webp`;
 export const url = (p = '') => `${base}/${p}`;
 
-// Upcoming domain. Used for canonical/og:url and shown in the footer.
-export const DOMAIN = 'cbsmarketinglab.dk';
+// Live domain. Used for canonical/og:url and shown in the footer.
+export const DOMAIN = 'cbsmarketinglab.com';
 export const SITE_URL = `https://${DOMAIN}`;
 
 export const EMAIL = 'general.marketinglab@gmail.com';
